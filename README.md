@@ -18,17 +18,27 @@ When civil, cost, or technical office engineers evaluate 3 to 5 contractor Excel
 ## Screenshots
 
 ### Terminal Output (`cmder`)
+
 ![Terminal Output](images/5.JPG)
 
 ### Exported Excel Workbook (4 Sheets)
 
-| Sheet 1: `Executive_Summary` | Sheet 2: `Price_Comparison_Matrix` |
-| :---: | :---: |
-| ![Executive Summary](images/1.JPG) | ![Price Comparison Matrix](images/2.JPG) |
+**Sheet 1: `Executive_Summary`**
 
-| Sheet 3: `Math_&_Qty_Audit` | Sheet 4: `Front_Loading_Analysis` |
-| :---: | :---: |
-| ![Math & Qty Audit](images/3.JPG) | ![Front Loading Analysis](images/4.JPG) |
+![Executive Summary](images/1.JPG)
+
+**Sheet 2: `Price_Comparison_Matrix`**
+
+![Price Comparison Matrix](images/2.JPG)
+
+**Sheet 3: `Math_&_Qty_Audit`**
+
+![Math & Qty Audit](images/3.JPG)
+
+**Sheet 4: `Front_Loading_Analysis`**
+
+![Front Loading Analysis](images/4.JPG)
+
 ---
 
 ## Project Structure
